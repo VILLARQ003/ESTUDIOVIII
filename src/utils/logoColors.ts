@@ -169,7 +169,7 @@ export function resolveLogoColors(theme: LogoTheme) {
  */
 export function generateStandaloneLogoSvg(theme: LogoTheme): string {
   const { topBg, bottomBg, topLetters, bottomLetters } = resolveLogoColors(theme);
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 200" width="500" height="1000" role="img" aria-label="ESTUDIO - V I I.I. Logo">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 200" width="500" height="1000" role="img" aria-label="ESTUDIO - VIII Logo">
   <rect x="0" y="0" width="100" height="100" fill="${topBg}" />
   <rect x="0" y="100" width="100" height="100" fill="${bottomBg}" />
   <g fill="${topLetters}">

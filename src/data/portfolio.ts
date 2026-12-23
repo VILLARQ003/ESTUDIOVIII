@@ -87,8 +87,8 @@ export interface ArchiveWork {
 }
 
 export const STUDIO_CONFIG = {
-  brandName: 'ESTUDIO • VII.I.',
-  architectName: 'ESTUDIO • VII.I.',
+  brandName: 'ESTUDIO - VIII',
+  architectName: 'ESTUDIO - VIII',
   // Replace with your 10-digit Monterrey number prefixed by Mexico country code 52 (no spaces or +)
   whatsappNumber: '528116072702',
   whatsappDisplay: '+52 (81) 1607 2702',
@@ -2625,8 +2625,8 @@ export const UI_COPY = {
     kicker: { es: '01. Introducción personal', en: '01. Personal introduction' },
     heading: { es: 'Filosofía, materia y contexto regiomontano.', en: 'Philosophy, material honesty, and northern context.' },
     p1: {
-      es: 'En ESTUDIO • VII.I., estudio de arquitectura radicado en Monterrey, Nuevo León, proyectamos arquitectura que equilibra sobriedad atemporal con el rigor térmico y constructivo que exige el noreste mexicano.',
-      en: 'At ESTUDIO • VII.I., an architectural practice based in Monterrey, Nuevo León, we design architecture that balances timeless spatial restraint with the thermal and tectonic rigor demanded by northern Mexico.',
+      es: 'En ESTUDIO - VIII, estudio de arquitectura radicado en Monterrey, Nuevo León, proyectamos arquitectura que equilibra sobriedad atemporal con el rigor térmico y constructivo que exige el noreste mexicano.',
+      en: 'At ESTUDIO - VIII, an architectural practice based in Monterrey, Nuevo León, we design architecture that balances timeless spatial restraint with the thermal and tectonic rigor demanded by northern Mexico.',
     },
     p2: {
       es: 'Trabajamos con la nobleza de los materiales locales —concreto aparente enduelado, acero estructural y piedra caliza de la región— utilizándolos sin artificios para esculpir atmósferas serenas donde la luz natural y la sombra construyen el espacio.',

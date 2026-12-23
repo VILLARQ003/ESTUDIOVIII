@@ -11,7 +11,7 @@ export function Footer({ lang }: FooterProps) {
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-xs text-[#76746E]">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
           <span className="font-['Helvetica_Neue',Helvetica,Arial,sans-serif] tracking-[0.12em] text-[#1A1A18] font-medium">
-            ESTUDIO - V I I.I.
+            ESTUDIO - VIII
           </span>
           <span aria-hidden="true">·</span>
           <span>© 2026 {UI_COPY.footer.rights[lang]}</span>

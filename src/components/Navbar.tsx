@@ -77,20 +77,15 @@ export function Navbar({ lang, onToggleLanguage }: NavbarProps) {
 
           <a
             href="#top"
-            aria-label="ESTUDIO - V I I.I."
+            aria-label="ESTUDIO - VIII"
             className="font-['Helvetica_Neue',Helvetica,Arial,sans-serif] inline-flex items-center text-base md:text-lg font-medium text-[#1A1A18] whitespace-nowrap shrink-0 hover:opacity-70 transition-opacity duration-150"
           >
             <span className="tracking-[0.16em]">ESTUDIO</span>
             <span className="mx-3 text-[#1A1A18]/70" aria-hidden="true">
               -
             </span>
-            <span className="inline-flex items-baseline gap-[0.26em]" aria-hidden="true">
-              <span>V</span>
-              <span>I</span>
-              <span>
-                I<span className="text-[#1A1A18]/70">.</span>I
-                <span className="text-[#1A1A18]/70">.</span>
-              </span>
+            <span className="tracking-[0.16em]" aria-hidden="true">
+              VIII
             </span>
           </a>
 

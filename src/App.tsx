@@ -37,8 +37,8 @@ export default function App() {
     document.documentElement.lang = lang;
     document.title =
       lang === 'es'
-        ? 'ESTUDIO - V I I.I. — Portafolio | Monterrey, MX'
-        : 'ESTUDIO - V I I.I. — Architectural Portfolio | Monterrey, MX';
+        ? 'ESTUDIO - VIII — Portafolio | Monterrey, MX'
+        : 'ESTUDIO - VIII — Architectural Portfolio | Monterrey, MX';
   }, [lang]);
 
   const handleToggleLanguage = () => {

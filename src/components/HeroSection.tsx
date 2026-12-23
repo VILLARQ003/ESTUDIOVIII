@@ -71,7 +71,7 @@ export function HeroSection({ lang, onSelectProject }: HeroSectionProps) {
                 <p className="text-[11px] tracking-[0.06em] text-white/75 mb-1">
                   {lang === 'es' ? 'ESTUDIO' : 'STUDIO'}
                 </p>
-                <p className="font-normal">ESTUDIO - V I I.I.</p>
+                <p className="font-normal">ESTUDIO - VIII</p>
               </div>
 
               <div>

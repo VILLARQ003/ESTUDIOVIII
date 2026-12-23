@@ -66,7 +66,7 @@ export function LogoCustomizerPopover({
     const url = URL.createObjectURL(blob);
     const anchor = document.createElement('a');
     anchor.href = url;
-    anchor.download = 'estudio-vii-i-logo.svg';
+    anchor.download = 'estudio-viii-logo.svg';
     document.body.appendChild(anchor);
     anchor.click();
     document.body.removeChild(anchor);
@@ -86,7 +86,7 @@ export function LogoCustomizerPopover({
           <p className="text-xs font-mono text-[#5A5852]">
             {lang === 'es' ? 'Identidad editable' : 'Editable monogram'}
           </p>
-          <p className="text-sm font-medium text-[#161615]">ESTUDIO - V I I.I.</p>
+          <p className="text-sm font-medium text-[#161615]">ESTUDIO - VIII</p>
         </div>
         <button
           type="button"

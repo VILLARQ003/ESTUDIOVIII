@@ -15,11 +15,11 @@ export interface ProjectInquiryPayload {
 export function buildDirectWhatsAppUrl(lang: Language, projectReference?: string): string {
   const message = projectReference
     ? lang === 'es'
-      ? `Hola ${STUDIO_CONFIG.architectName}, vi "${projectReference}" en tu portafolio de arquitectura y me gustaría conversar sobre un proyecto similar.`
-      : `Hello ${STUDIO_CONFIG.architectName}, I saw "${projectReference}" in your architectural portfolio and would like to discuss a similar project.`
+      ? `Buen día, vi su página y el proyecto "${projectReference}" y me gustaría conversar sobre un nuevo proyecto.`
+      : `Good day, I saw your website and the "${projectReference}" project and would like to discuss a new project.`
     : lang === 'es'
-      ? `Hola ${STUDIO_CONFIG.architectName}, vi tu portafolio de arquitectura en Monterrey y me gustaría conversar sobre un nuevo proyecto.`
-      : `Hello ${STUDIO_CONFIG.architectName}, I saw your Monterrey architectural portfolio and would like to discuss a new project.`;
+      ? `Buen día, vi su página y sus proyectos y me gustaría conversar sobre un nuevo proyecto.`
+      : `Good day, I saw your website and projects and would like to discuss a new project.`;
 
   return `https://wa.me/${STUDIO_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
 }
@@ -40,7 +40,7 @@ export function formatInquiryWhatsAppMessage(
 
   if (lang === 'es') {
     return [
-      `Hola ${STUDIO_CONFIG.architectName}, te contacto desde tu portafolio web para cotizar un proyecto.`,
+      `Buen día, vi su página y sus proyectos y me gustaría conversar sobre un nuevo proyecto.`,
       '',
       `*Nombre:* ${cleanName}`,
       `*Ubicación:* ${cleanLocation}`,
@@ -51,7 +51,7 @@ export function formatInquiryWhatsAppMessage(
   }
 
   return [
-    `Hello ${STUDIO_CONFIG.architectName}, I am reaching out from your portfolio website regarding a new architectural commission.`,
+    `Good day, I saw your website and projects and would like to discuss a new project.`,
     '',
     `*Name:* ${cleanName}`,
     `*Location:* ${cleanLocation}`,
