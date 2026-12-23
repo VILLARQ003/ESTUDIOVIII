@@ -225,7 +225,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
       },
     ],
   },
-  image: '/assets/umbra/umbra_exterior.png',
+  image: '/assets/umbra/umbra_exterior.webp',
   imageAlt: {
     es: 'Vista exterior al atardecer de UMBRA, centro comunitario de bienestar psicológico y emocional',
     en: 'Twilight exterior view of UMBRA, community center for psychological and emotional well-being',
@@ -256,7 +256,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Fachada de paneles metálicos perforados retroiluminados que tamizan la luz, acompañada de plaza arbolada y acceso peatonal universal.',
         en: 'Backlit perforated metal facade panels filtering daylight, framed by a tree-lined plaza and universally accessible pedestrian approach.',
       },
-      image: '/assets/umbra/umbra_exterior.png',
+      image: '/assets/umbra/umbra_exterior.webp',
       imageAlt: {
         es: 'Fachada exterior al atardecer de UMBRA con paneles metálicos perforados y plaza de acceso',
         en: 'Twilight exterior facade of UMBRA with perforated metal panels and arrival plaza',
@@ -276,7 +276,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Vestíbulo central de luz difusa articulado en torno a un patio interior arbolado, columna escultórica orgánica y zonas de estancia accesibles.',
         en: 'Daylit central atrium organized around a glazed tree courtyard, sculptural organic column, and barrier-free waiting lounges.',
       },
-      image: '/assets/umbra/umbra_lobby.png',
+      image: '/assets/umbra/umbra_lobby.webp',
       imageAlt: {
         es: 'Lobby principal de UMBRA con recepción central, columna orgánica y patio interior arbolado',
         en: 'UMBRA main lobby with central reception desk, organic column, and glazed interior tree court',
@@ -296,7 +296,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Espacio íntimo de acompañamiento emocional con muros acústicos texturizados, lambrín de madera, iluminación cálida indirecta y zona de diálogo.',
         en: 'Intimate counseling suite featuring acoustic textured walls, timber slat accenting, warm indirect lighting, and a quiet sunlit seating alcove.',
       },
-      image: '/assets/umbra/umbra_consultorio.png',
+      image: '/assets/umbra/umbra_consultorio.webp',
       imageAlt: {
         es: 'Consultorio terapéutico de UMBRA con escritorio de madera, muros acústicos e iluminación cálida',
         en: 'UMBRA therapy consultation room with timber desk, acoustic walls, and warm lighting',
@@ -316,7 +316,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Salón comunitario para conferencias, talleres y encuentros educativos con paneles acústicos de madera clara, cortinaje traslúcido e iluminación natural perimetral.',
         en: 'Community hall for talks, workshops, and educational gatherings with light wood acoustic panels, sheer drapery, and perimeter daylight.',
       },
-      image: '/assets/umbra/umbra_foro_final.jpg',
+      image: '/assets/umbra/umbra_foro_final.webp',
       imageAlt: {
         es: 'Foro Integral de UMBRA con auditorio flexible, paneles de madera clara y ventanales de piso a techo',
         en: 'UMBRA Integral Forum with flexible seating, light wood acoustic panels, and floor-to-ceiling glazing',
@@ -336,7 +336,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Espacio a doble altura para musicoterapia y expresión corporal, envuelto por celosías perforadas que filtran la luz y bancas perimetrales de madera.',
         en: 'Double-height hall for music therapy and movement, wrapped in perforated screens that diffuse daylight alongside perimeter timber bench seating.',
       },
-      image: '/assets/umbra/umbra_salon_musica_final_v2.jpg',
+      image: '/assets/umbra/umbra_salon_musica_final_v2.webp',
       imageAlt: {
         es: 'Salón de música y expresión de UMBRA a doble altura con celosía perforada, piano y bancas de madera',
         en: 'Double-height music and expression hall at UMBRA with perforated screens, grand piano, and timber benches',
@@ -356,7 +356,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Módulo habitacional de estancia temporal con carpintería integral en madera y acero negro, iluminación indirecta serena y ventanal con luz natural.',
         en: 'Temporary care suite with integrated timber and blackened steel millwork, calm indirect lighting, and full-height daylight glazing.',
       },
-      image: '/assets/umbra/umbra_cuarto_final.jpg',
+      image: '/assets/umbra/umbra_cuarto_final.webp',
       imageAlt: {
         es: 'Habitación de estancia de UMBRA con literas integradas en madera, clóset acristalado e iluminación cálida',
         en: 'UMBRA residential care suite with built-in timber bunks, glazed wardrobe, and warm indirect lighting',
@@ -376,7 +376,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Implantación general en Valle Oriente que articula los cuatro cuerpos del edificio alrededor del patio circular central, áreas verdes, estacionamiento exterior y puente peatonal de acceso.',
         en: 'Overall Valle Oriente site plan organizing the four architectural wings around the circular central courtyard, green grounds, surface parking, and pedestrian access bridge.',
       },
-      image: '/assets/umbra/plan_sitio.png',
+      image: '/assets/umbra/plan_sitio.webp',
       imageAlt: {
         es: 'Plano arquitectónico de sitio y conjunto de UMBRA con patio central, áreas verdes y accesos',
         en: 'Architectural site and master plan of UMBRA showing central courtyard, gardens, and site access',
@@ -397,7 +397,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Distribución de planta baja en torno al vestíbulo arbolado central, vinculando consultorios de la Clínica, Foro Integral, Talleres y jardines terapéuticos perimetrales.',
         en: 'Ground floor layout organized around the tree-filled central atrium, connecting Clinic consultation rooms, Integral Forum, Workshops, and perimeter therapeutic gardens.',
       },
-      image: '/assets/umbra/plan_planta_baja.png',
+      image: '/assets/umbra/plan_planta_baja.webp',
       imageAlt: {
         es: 'Plano arquitectónico de planta baja de UMBRA mostrando lobby circular, clínica, foro, talleres y áreas verdes',
         en: 'Architectural ground floor plan of UMBRA showing circular lobby, clinic, forum, workshops, and green courts',
@@ -418,7 +418,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Organización de niveles superiores que albergan áreas clínicas especializadas, talleres de expresión y módulos habitacionales de Residencias con vistas hacia el patio central.',
         en: 'Upper level arrangement housing specialized clinical suites, expressive workshops, and Residential Care modules oriented toward the central landscaped court.',
       },
-      image: '/assets/umbra/plan_planta_tipo.png',
+      image: '/assets/umbra/plan_planta_tipo.webp',
       imageAlt: {
         es: 'Plano arquitectónico de planta tipo de UMBRA con zonificación de niveles superiores',
         en: 'Architectural typical upper floor plan of UMBRA',
@@ -439,7 +439,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Nivel subterráneo destinado a estacionamiento, circulaciones vehiculares, cuartos técnicos y núcleos verticales de accesibilidad universal que conectan directamente con el vestíbulo.',
         en: 'Subterranean level accommodating parking, vehicular circulation, MEP rooms, and universally accessible vertical cores connecting directly into the central lobby.',
       },
-      image: '/assets/umbra/plan_sotano.jpg',
+      image: '/assets/umbra/plan_sotano.webp',
       imageAlt: {
         es: 'Plano arquitectónico de sótano de UMBRA con estacionamiento subterráneo y núcleos de elevadores',
         en: 'Architectural basement plan of UMBRA with underground parking and elevator cores',
@@ -460,7 +460,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Alzado principal que muestra el ritmo vertical de la envolvente eco-brutalista, el juego volumétrico de los cuatro núcleos, el puente peatonal y la relación con la escala humana.',
         en: 'Primary elevation showcasing the vertical rhythm of the eco-brutalist envelope, volumetric interplay of the four wings, pedestrian bridge, and human-scale approach.',
       },
-      image: '/assets/umbra/fachada_frontal.jpg',
+      image: '/assets/umbra/fachada_frontal.webp',
       imageAlt: {
         es: 'Alzado de fachada frontal de UMBRA con ejes estructurales, vegetación y escala humana',
         en: 'Front architectural elevation of UMBRA with structural gridlines, trees, and human scale',
@@ -481,7 +481,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Alzado lateral que evidencia la modulación de paneles perforados, el control solar pasivo de los vanos acristalados y la integración de la arquitectura con el paisaje arbolado.',
         en: 'Side elevation illustrating the modular perforated facade panels, passive solar shading of glazed openings, and integration with the surrounding tree canopy.',
       },
-      image: '/assets/umbra/fachada_lateral.jpg',
+      image: '/assets/umbra/fachada_lateral.webp',
       imageAlt: {
         es: 'Alzado de fachada lateral de UMBRA con modulación de envolvente y paisaje',
         en: 'Side architectural elevation of UMBRA showing envelope modulation and landscaping',
@@ -502,7 +502,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Corte longitudinal a través del vestíbulo central que revela la columna orgánica escultórica, las dobles alturas, la entrada de luz cenital y la continuidad espacial entre los bloques.',
         en: 'Longitudinal section cutting through the central atrium, revealing the sculptural organic column, double-height volumes, zenithal daylighting, and spatial continuity across wings.',
       },
-      image: '/assets/umbra/seccion_longitudinal.jpg',
+      image: '/assets/umbra/seccion_longitudinal.webp',
       imageAlt: {
         es: 'Corte arquitectónico longitudinal de UMBRA mostrando la columna orgánica central y niveles interiores',
         en: 'Longitudinal architectural section of UMBRA showing the sculptural central column and interior levels',
@@ -523,7 +523,7 @@ export const HERO_SHOWCASE: FeaturedProject = {
         es: 'Corte transversal que detalla la proporción de los espacios terapéuticos, el vínculo con los patios arbolados, el nivel de sótano y el comportamiento bioclimático de la envolvente.',
         en: 'Cross section detailing the proportions of therapeutic spaces, connection to landscaped courtyards, basement level, and bioclimatic behavior of the building envelope.',
       },
-      image: '/assets/umbra/seccion_transversal.jpg',
+      image: '/assets/umbra/seccion_transversal.webp',
       imageAlt: {
         es: 'Corte arquitectónico transversal de UMBRA detallando niveles, patios y estructura',
         en: 'Transverse architectural section of UMBRA detailing levels, courtyards, and structure',
@@ -582,7 +582,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
       es: 'Sistema híbrido de marcos estructurales en concreto y madera prensada de alta resistencia, complementado con cubiertas modulares de ladrillo y acero ligero para zonas exteriores.',
       en: 'Hybrid structural frame combining reinforced concrete and high-strength engineered timber, complemented by modular brick-and-steel shade canopies across outdoor courts.',
     },
-    image: '/assets/uanl-cids/exterior_nocturno_final.jpg',
+    image: '/assets/uanl-cids/exterior_nocturno_final.webp',
     imageAlt: {
       es: 'Vista exterior nocturna de UANL — Centro de Investigación para el Desarrollo Sustentable con plaza de acceso, turbina eólica vertical y pérgolas bioclimáticas',
       en: 'Nocturnal exterior view of UANL — Center for Sustainable Development Research showing the arrival plaza, vertical wind turbine, and bioclimatic canopies',
@@ -602,7 +602,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Explanada principal iluminada al anochecer que integra mobiliario bioclimático con cubierta vegetal, turbina eólica de eje vertical, espejos de agua y fachada acristalada del centro de investigación.',
           en: 'Illuminated twilight arrival plaza integrating vegetated shade seating canopies, a vertical-axis wind turbine, reflecting pools, and the glazed facade of the research center.',
         },
-        image: '/assets/uanl-cids/exterior_nocturno_final.jpg',
+        image: '/assets/uanl-cids/exterior_nocturno_final.webp',
         imageAlt: {
           es: 'Vista exterior nocturna de la plaza principal del Centro de Investigación para el Desarrollo Sustentable UANL',
           en: 'Night exterior view of the main arrival plaza at UANL Sustainable Development Research Center',
@@ -622,7 +622,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Plano de diagnóstico urbano en radios de 200 m, 500 m y 900 m que mapea Ciudad Universitaria UANL, corredores industriales y comerciales, vialidades principales y áreas verdes.',
           en: 'Urban diagnostic plan mapping 200 m, 500 m, and 900 m catchment radii across UANL Ciudad Universitaria, industrial and commercial corridors, primary arterials, and green spaces.',
         },
-        image: '/assets/uanl-cids/urbano.png',
+        image: '/assets/uanl-cids/urbano.webp',
         imageAlt: {
           es: 'Plano de análisis urbano con radios de 200m, 500m y 900m alrededor del sitio junto a Ciudad Universitaria UANL',
           en: 'Urban analysis map with 200m, 500m, and 900m radii around the site beside UANL Ciudad Universitaria',
@@ -642,7 +642,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Vista axonométrica que sintetiza la implantación del conjunto sobre Avenida Universidad, articulando el edificio de investigación, la plaza comercial, el puente peatonal y el tejido verde universitario.',
           en: 'Axonometric overview illustrating the site integration along Avenida Universidad, uniting the research building, brick commercial wing, pedestrian overpass, and university green network.',
         },
-        image: '/assets/uanl-cids/isometrico_final.png',
+        image: '/assets/uanl-cids/isometrico_final.webp',
         imageAlt: {
           es: 'Dibujo isométrico arquitectónico del conjunto UANL sobre Avenida Universidad y su entorno inmediato',
           en: 'Architectural isometric drawing of the UANL complex along Avenida Universidad and its immediate context',
@@ -662,7 +662,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Cruce peatonal elevado con intervención gráfica de identidad universitaria que reduce la velocidad vehicular, amplía banquetas y conecta el transporte público con la plaza comercial y el edificio principal.',
           en: 'Elevated pedestrian macro-crossing with university-identity paving graphics that calms traffic, widens sidewalks, and connects transit corridors to the commercial plaza and main building.',
         },
-        image: '/assets/uanl-cids/exterior_diurno_final.jpg',
+        image: '/assets/uanl-cids/exterior_diurno_final.webp',
         imageAlt: {
           es: 'Perspectiva al atardecer del macro cruce peatonal en Avenida Universidad frente al Centro de Investigación UANL',
           en: 'Dusk perspective of the pedestrian macro-crossing on Avenida Universidad facing the UANL Research Center',
@@ -682,7 +682,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Recorrido peatonal y ciclista arbolado que articula el volumen en voladizo del centro de investigación con el corredor comercial de arcos de ladrillo, refrescado por canales de agua.',
           en: 'Tree-lined pedestrian and cycling promenade linking the cantilevered research volume with the brick-arched commercial corridor, passively cooled by linear water features.',
         },
-        image: '/assets/uanl-cids/pasillo_final.png',
+        image: '/assets/uanl-cids/pasillo_final.webp',
         imageAlt: {
           es: 'Pasillo peatonal diurno con árboles maduros, espejo de agua, arcos de ladrillo y fachada en voladizo',
           en: 'Daytime pedestrian promenade with mature trees, reflecting pool, brick arches, and cantilevered facade',
@@ -702,7 +702,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Terrazas cubiertas con jardineras perimetrales de madera y vegetación ornamental que ofrecen espacios de lectura, encuentro estudiantil y diálogo visual con las celosías de ladrillo.',
           en: 'Covered upper terraces lined with timber planters and ornamental grasses, offering shaded study and gathering lounges overlooking the brick latticework.',
         },
-        image: '/assets/uanl-cids/balcones.jpg',
+        image: '/assets/uanl-cids/balcones.webp',
         imageAlt: {
           es: 'Terraza techada con salas de estar, jardineras de madera y vista hacia celosías de ladrillo y arbolado',
           en: 'Covered balcony terrace with lounge seating, timber planters, and views toward brick screens and trees',
@@ -722,7 +722,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Espacio productivo y educativo bajo una pérgola escultórica de losas de madera que filtra la luz solar, acompañado de cultivos urbanos y jardineras colgantes en los niveles superiores.',
           en: 'Productive outdoor workshop and community garden beneath a sculptural wooden slab pergola filtering sunlight, paired with hanging planters on the upper research terraces.',
         },
-        image: '/assets/uanl-cids/huerto_urbano_final.jpg',
+        image: '/assets/uanl-cids/huerto_urbano_final.webp',
         imageAlt: {
           es: 'Huerto comunitario y taller exterior bajo una pérgola escultórica de losas de madera junto al edificio principal',
           en: 'Community garden and outdoor workshop under a sculptural wooden slab pergola beside the main research building',
@@ -742,7 +742,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Alzado del sistema de espera digna para usuarios del transporte público, conformado por estructuras arboladas con cubierta vegetal colgante y bancas circulares integradas.',
           en: 'Elevation of the public transit waiting system composed of sculptural funnel canopies with hanging greenery and integrated circular seating benches.',
         },
-        image: '/assets/uanl-cids/mobiliario_paradas.png',
+        image: '/assets/uanl-cids/mobiliario_paradas.webp',
         imageAlt: {
           es: 'Alzado arquitectónico de micro-paradas de transporte público con cubierta vegetal y bancas circulares',
           en: 'Architectural elevation of public transit micro-stops with green canopies and circular benches',
@@ -762,7 +762,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Alzado ilustrado del pabellón comercial en ladrillo aparente que enmarca áreas de estancia sombreadas y reactiva la vida cotidiana de estudiantes y visitantes.',
           en: 'Illustrated elevation of the exposed-brick commercial pavilion framing shaded gathering areas and revitalizing daily student and visitor life.',
         },
-        image: '/assets/uanl-cids/comercio.png',
+        image: '/assets/uanl-cids/comercio.webp',
         imageAlt: {
           es: 'Ilustración arquitectónica en alzado del pabellón comercial de ladrillo con acceso sombreado y vegetación',
           en: 'Architectural elevation vignette of the brick commercial pavilion with shaded entrance and greenery',
@@ -806,7 +806,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
       es: 'Edificios universitarios elevados sobre columnas de concreto aparente que liberan plantas bajas permeables, complementados por bloques modulares de vivienda multifamiliar y cubiertas ligeras de acero para equipamiento urbano.',
       en: 'Elevated concrete-frame academic pavilions freeing permeable ground-level plazas, paired with modular mid-rise housing blocks and lightweight steel canopies for transit and urban amenities.',
     },
-    image: '/assets/distrito-uni-juarez/campus_juarez_dia_final.jpg',
+    image: '/assets/distrito-uni-juarez/campus_juarez_dia_final.webp',
     imageAlt: {
       es: 'Vista diurna del pabellón académico de concreto aparente en DISTRITO UNI — JUÁREZ con plaza exterior sombreada y usuarios',
       en: 'Daytime view of the exposed concrete academic pavilion in DISTRITO UNI — JUÁREZ with shaded outdoor plaza and visitors',
@@ -917,7 +917,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Edificio académico de concreto aparente elevado sobre columnas que genera una planta baja abierta y accesible, acompañada de terrazas sombreadas, áreas de convivencia al aire libre y arborización nativa.',
           en: 'Board-formed concrete academic pavilion lifted on pilotis to create an open, universally accessible ground plaza with shaded outdoor seating and native canopy trees.',
         },
-        image: '/assets/distrito-uni-juarez/campus_juarez_dia_final.jpg',
+        image: '/assets/distrito-uni-juarez/campus_juarez_dia_final.webp',
         imageAlt: {
           es: 'Vista diurna del pabellón académico de concreto aparente en Campus Juárez con plaza exterior sombreada y usuarios',
           en: 'Daytime view of the exposed concrete academic pavilion at Campus Juárez with shaded outdoor plaza and visitors',
@@ -937,7 +937,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Planta de conjunto sobre el polígono de Valle Condesa que articula UANL Campus Juárez, centro deportivo, kínder, primaria, secundaria, zonas unifamiliares y multifamiliares, comercio de proximidad y tres rotondas hito.',
           en: 'Site-wide master plan over Valle Condesa organizing UANL Campus Juárez, sports complex, kindergarten, primary and secondary schools, single- and multi-family housing, retail, and three landmark roundabouts.',
         },
-        image: '/assets/distrito-uni-juarez/plan_urbano.jpg',
+        image: '/assets/distrito-uni-juarez/plan_urbano.webp',
         imageAlt: {
           es: 'Plan maestro urbano aéreo de Distrito Uni Juárez señalando UANL Campus Juárez, zonas habitacionales, escuelas, comercio y centro deportivo',
           en: 'Aerial urban master plan of Distrito Uni Juárez labeling UANL Campus Juárez, residential zones, schools, retail, and sports center',
@@ -957,7 +957,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Perspectiva nocturna del Campus UANL Juárez que articula los edificios académicos en concreto aparente, canchas deportivas iluminadas, estacionamiento arbolado y bahía de transporte público sobre la avenida principal.',
           en: 'Aerial night perspective of UANL Campus Juárez uniting exposed concrete academic buildings, illuminated multi-sport courts, tree-shaded parking, and the main avenue public transit bay.',
         },
-        image: '/assets/distrito-uni-juarez/campus_juarez_nocturno_final.jpg',
+        image: '/assets/distrito-uni-juarez/campus_juarez_nocturno_final.webp',
         imageAlt: {
           es: 'Vista aérea nocturna del Campus UANL Juárez con canchas deportivas iluminadas, pabellones de concreto y parada de autobús',
           en: 'Aerial night view of UANL Campus Juárez with lit sports courts, concrete pavilions, and bus shelter',
@@ -977,7 +977,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Intersección de usos mixtos con banquetas amplias arboladas, bolardos luminosos, ciclovía segregada y paso peatonal de alta visibilidad que prioriza la seguridad y reactiva la planta baja comercial.',
           en: 'Mixed-use corner featuring wide tree-lined sidewalks, illuminated bollards, a segregated bike lane, and high-visibility crosswalks prioritizing pedestrian safety and active retail frontages.',
         },
-        image: '/assets/distrito-uni-juarez/cruce_peatonal_final.jpg',
+        image: '/assets/distrito-uni-juarez/cruce_peatonal_final.webp',
         imageAlt: {
           es: 'Cruce peatonal urbano con bolardos iluminados, ciclovía roja, palmas y edificio de usos mixtos en Distrito Uni Juárez',
           en: 'Urban pedestrian crossing with lit bollards, red bike lane, palms, and mixed-use commercial building in Distrito Uni Juárez',
@@ -997,7 +997,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Estación de transporte público con cubierta ligera de acero iluminada, bancas de madera, ciclopuertos integrados y ciclovía continua para garantizar traslados dignos y seguros al anochecer.',
           en: 'Illuminated steel-and-timber transit shelter equipped with integrated bike racks, glowing pedestrian bollards, and a continuous red bikeway ensuring safe, dignified evening commutes.',
         },
-        image: '/assets/distrito-uni-juarez/parada_urbana_final.jpg',
+        image: '/assets/distrito-uni-juarez/parada_urbana_final.webp',
         imageAlt: {
           es: 'Parada urbana nocturna iluminada con estructura metálica negra, bancas de madera, ciclovía y autobús público',
           en: 'Illuminated night transit stop with blackened steel canopy, timber benches, bike lane, and public bus',
@@ -1017,7 +1017,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Conjunto habitacional multifamiliar de media densidad en concreto texturizado con balcones y frentes activos hacia el corredor arbolado de transporte y ciclovía, integrando vivienda digna al distrito universitario.',
           en: 'Mid-rise multi-family social housing in textured concrete with balconies fronting the palm-lined transit and cycling corridor, anchoring accessible living within the university district.',
         },
-        image: '/assets/distrito-uni-juarez/vivienda_social_final.jpg',
+        image: '/assets/distrito-uni-juarez/vivienda_social_final.webp',
         imageAlt: {
           es: 'Edificios de vivienda social multifamiliar en concreto aparente frente a avenida arbolada con ciclovía en Distrito Uni Juárez',
           en: 'Multi-family social housing blocks in textured concrete fronting a palm-lined avenue and bike lane in Distrito Uni Juárez',
@@ -1037,7 +1037,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Maqueta arquitectónica y urbana en madera cortada con láser del Campus Juárez y su entorno, exhibida junto a los trofeos de 1er Lugar en Hábitat FARQ UANL 2024 y las láminas de análisis.',
           en: 'Laser-cut wooden architectural and urban scale model of Campus Juárez and its master plan, displayed alongside the 1st Place Hábitat FARQ UANL 2024 awards and analysis boards.',
         },
-        image: '/assets/distrito-uni-juarez/whatsapp_image_2026-12-20_at_12.47.44_am.jpeg',
+        image: '/assets/distrito-uni-juarez/whatsapp_image_2026-12-20_at_12.47.44_am.webp',
         imageAlt: {
           es: 'Maqueta física en madera de Distrito Uni Juárez junto a los trofeos de 1er Lugar Hábitat FARQ UANL 2024 y láminas del plan maestro',
           en: 'Physical wooden scale model of Distrito Uni Juárez with 1st Place Hábitat FARQ UANL 2024 trophies and master plan boards',
@@ -1058,7 +1058,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Presentación oficial del Plan Maestro de Distrito Universitario Juárez en la Facultad de Arquitectura UANL, integrando maqueta física, láminas de diagnóstico y folleto editorial.',
           en: 'Official presentation of the Juárez University District Master Plan at the UANL School of Architecture, bringing together the physical scale model, diagnostic boards, and editorial brochure.',
         },
-        image: '/assets/distrito-uni-juarez/whatsapp_image_2026-12-20_at_12.47.45_am.jpeg',
+        image: '/assets/distrito-uni-juarez/whatsapp_image_2026-12-20_at_12.47.45_am.webp',
         imageAlt: {
           es: 'Presentación de Distrito Uni Juárez en la exposición Hábitat FARQ UANL junto a la maqueta y láminas del plan maestro',
           en: 'Presentation of Distrito Uni Juárez at the Hábitat FARQ UANL exhibition beside the scale model and master plan boards',
@@ -1079,7 +1079,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Vista del módulo de exposición detallando las secciones viales, rutas de transporte, plano manzanero, recorrido digital interactivo y la maqueta general del campus.',
           en: 'View of the exhibition booth detailing street cross-sections, transit routes, block layout plans, interactive 3D walkthrough, and the campus scale model.',
         },
-        image: '/assets/distrito-uni-juarez/whatsapp_image_2026-12-20_at_12.47.45_a.jpeg',
+        image: '/assets/distrito-uni-juarez/whatsapp_image_2026-12-20_at_12.47.45_a.webp',
         imageAlt: {
           es: 'Revisión de láminas de movilidad y plano manzanero junto a la maqueta física y modelo 3D de Distrito Uni Juárez',
           en: 'Review of mobility and block layout boards alongside the physical scale model and 3D model of Distrito Uni Juárez',
@@ -1123,7 +1123,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
       es: 'Muros perimetrales de carga con losas aligeradas y tres lucernarios metálicos rítmicos sobre los cubos verdes que estructuran la secuencia longitudinal libre de columnas.',
       en: 'Load-bearing perimeter walls supporting lightened roof slabs punctuated by three rhythmic steel-framed skylights over the green courtyards, creating a column-free longitudinal gallery.',
     },
-    image: '/assets/gala-pristina/fachada_final.jpg',
+    image: '/assets/gala-pristina/fachada_final.webp',
     imageAlt: {
       es: 'Fachada patrimonial de GALA PRISTINA en San Juan de Dios, Guadalajara, con friso de ladrillo rojo, rejas de herrería y acceso con celosía',
       en: 'Heritage street facade of GALA PRISTINA in San Juan de Dios, Guadalajara, with red brick frieze, wrought-iron grilles, and filigree entrance',
@@ -1234,7 +1234,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Frente urbano en San Juan de Dios que respeta la escala y materialidad histórica del barrio —aplanado blanco, friso de ladrillo rojo, herrerías tradicionales y puerta con celosía— como umbral silencioso hacia la galería.',
           en: 'Street elevation in San Juan de Dios honoring historic neighborhood scale and materiality—white plaster, red brick frieze, wrought-iron grilles, and filigree doorway—as a quiet threshold to the gallery.',
         },
-        image: '/assets/gala-pristina/fachada_final.jpg',
+        image: '/assets/gala-pristina/fachada_final.webp',
         imageAlt: {
           es: 'Fachada exterior de GALA PRISTINA en Jarauta 291, Guadalajara, con ladrillo rojo y muro blanco',
           en: 'Exterior street facade of GALA PRISTINA at Jarauta 291, Guadalajara, in red brick and white plaster',
@@ -1254,7 +1254,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Recinto museográfico de piso de concreto pulido, iluminación perimetral indirecta, rieles de acento negro mate y bancas minimalistas junto a los cubos verdes en vidrio esmerilado.',
           en: 'Museum hall featuring honed concrete floors, perimeter cove wash, matte-black track spotlights, minimalist benches, and glowing frosted-glass green courtyards.',
         },
-        image: '/assets/gala-pristina/sala_ppal_1.jpg',
+        image: '/assets/gala-pristina/sala_ppal_1.webp',
         imageAlt: {
           es: 'Sala principal de exposición de GALA PRISTINA con visitantes, bancas minimalistas y cubos verdes de vidrio esmerilado',
           en: 'Main exhibition hall of GALA PRISTINA with visitors, minimalist benches, and frosted-glass green cubes',
@@ -1274,7 +1274,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Perspectiva hacia el segundo tramo de la galería donde las obras dialogan con la silueta difusa de la vegetación interior, filtrando la luz natural sin dañar las piezas expuestas.',
           en: 'Perspective toward the second bay of the gallery where suspended paintings dialogue with soft silhouettes of interior foliage, filtering daylight safely for conservation.',
         },
-        image: '/assets/gala-pristina/sala_ppal_2.jpg',
+        image: '/assets/gala-pristina/sala_ppal_2.webp',
         imageAlt: {
           es: 'Segunda vista de la sala principal de GALA PRISTINA destacando los cubos verdes iluminados con luz natural',
           en: 'Second view of GALA PRISTINA main gallery highlighting daylit frosted-glass green cubes',
@@ -1294,7 +1294,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Sala íntima flanqueada simétricamente por dos cubos verdes translúcidos, diseñada con vitrinas de vidrio sobre pedestales blancos para la contemplación de escultura contemporánea.',
           en: 'Intimate exhibition room flanked symmetrically by twin translucent green cubes, furnished with glass display vitrines on white plinths for contemporary sculpture.',
         },
-        image: '/assets/gala-pristina/exposicion_escultorica.jpg',
+        image: '/assets/gala-pristina/exposicion_escultorica.webp',
         imageAlt: {
           es: 'Sala de exposición escultórica de GALA PRISTINA con vitrinas de vidrio entre dos patios vegetales esmerilados',
           en: 'Sculpture exhibition hall at GALA PRISTINA with glass vitrines framed by frosted botanical courts',
@@ -1314,7 +1314,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Espacio de trabajo colectivo revestido en madera de encino, iluminado por un tragaluz lineal cenital y abierto mediante canceles corredizos hacia el jardín de contemplación posterior.',
           en: 'Oak-clad collective workshop illuminated by a continuous linear skylight and opening through full-height sliding glass directly onto the rear contemplation garden.',
         },
-        image: '/assets/gala-pristina/taller_colaborativo.jpg',
+        image: '/assets/gala-pristina/taller_colaborativo.webp',
         imageAlt: {
           es: 'Taller colaborativo de GALA PRISTINA con mesa de madera, tragaluz lineal y vista al jardín posterior',
           en: 'Collaborative workshop at GALA PRISTINA with oak worktable, linear skylight, and rear garden view',
@@ -1334,7 +1334,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Estudio privado de pintura y dibujo en lambrín vertical de madera y concreto pulido, con cortinaje blanco traslúcido y contacto directo con el jardín contemplativo.',
           en: 'Private painting and drawing studio in vertical timber slats and polished concrete, softened by sheer white drapery and direct views into the contemplation garden.',
         },
-        image: '/assets/gala-pristina/taller_personal.jpg',
+        image: '/assets/gala-pristina/taller_personal.webp',
         imageAlt: {
           es: 'Taller personal de GALA PRISTINA con caballete de pintura, mesa de dibujo en madera y ventanal al jardín',
           en: 'Private studio at GALA PRISTINA with painting easel, timber drafting table, and garden glazing',
@@ -1354,7 +1354,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Planta acotada del lote de 39.61 × 9.70 m que muestra la secuencia axial desde el recibidor y vestíbulo hasta las salas de exhibición, los seis cubos verdes (C.V.), talleres y jardín de contemplación.',
           en: 'Dimensioned floor plan of the 39.61 × 9.70 m lot illustrating the axial progression from foyer through main and secondary galleries, six Green Cubes (C.V.), studios, and contemplation garden.',
         },
-        image: '/assets/gala-pristina/plano_arquitectonico.jpg',
+        image: '/assets/gala-pristina/plano_arquitectonico.webp',
         imageAlt: {
           es: 'Planta arquitectónica acotada de GALA PRISTINA mostrando salas, cubos verdes, talleres y jardín de contemplación',
           en: 'Dimensioned architectural floor plan of GALA PRISTINA showing galleries, green cubes, studios, and garden',
@@ -1375,7 +1375,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
           es: 'Sección longitudinal que revela la jerarquía de alturas, los tres lucernarios piramidales sobre los cubos verdes (C.V.), el tránsito entre galería y talleres y el remate en el jardín posterior.',
           en: 'Longitudinal section revealing ceiling heights, the three pitched skylights crowning the Green Cubes (C.V.), the transition from exhibition halls to studios, and the rear garden.',
         },
-        image: '/assets/gala-pristina/seccion.jpg',
+        image: '/assets/gala-pristina/seccion.webp',
         imageAlt: {
           es: 'Corte longitudinal arquitectónico de GALA PRISTINA mostrando vestíbulo, cubos verdes con tragaluces, salas, talleres y jardín',
           en: 'Longitudinal architectural section of GALA PRISTINA showing foyer, skylit green cubes, galleries, studios, and garden',
@@ -1422,7 +1422,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
       es: 'Intervención interior integral sobre estructura residencial existente, resolviendo carpinterías fijas a medida, herrerías finas, plafones acústicos y coordinación ejecutiva de instalaciones e iluminación.',
       en: 'Comprehensive interior build-out within an existing residential structure, resolving custom fixed millwork, slender blackened steel frames, wood-and-rattan soffits, and coordinated lighting/MEP execution.',
     },
-    image: '/assets/sile/sala_final.jpg',
+    image: '/assets/sile/sala_final.webp',
     imageAlt: {
       es: 'Sala principal de SILÉ en San Pedro Garza García con plafón de ratán, bar de nogal iluminado, mesas de mármol y muro texturizado',
       en: 'Main living room of SILÉ in San Pedro Garza García with woven rattan ceiling inlay, backlit walnut bar, marble coffee tables, and textured plaster walls',
@@ -1522,7 +1522,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Estancia principal con muros en estuco mineral, plafón con inserto de ratán tejido, mueble bar de nogal retroiluminado, mesas de centro pétreas y cancel corredizo de vidrio acanalado.',
           en: 'Primary living room featuring mineral plaster walls, woven rattan ceiling inlay, backlit walnut bar cabinetry, organic marble coffee tables, and fluted glass sliding doors.',
         },
-        image: '/assets/sile/sala_final.jpg',
+        image: '/assets/sile/sala_final.webp',
         imageAlt: {
           es: 'Sala principal de SILÉ con mueble bar de nogal iluminado, plafón de ratán y mobiliario contemporáneo',
           en: 'SILÉ main living room with backlit walnut bar, woven rattan ceiling, and contemporary seating',
@@ -1542,7 +1542,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Comedor en madera de nogal bajo dos luminarias cónicas negro mate, respaldado por lambrines de piso a techo que enmarcan un nicho de mármol negro veteado y repisas metálicas.',
           en: 'Walnut dining table beneath twin matte-black drum pendants, backed by full-height walnut paneling framing a dramatic black-and-white veined marble buffet niche.',
         },
-        image: '/assets/sile/buffetera.jpg',
+        image: '/assets/sile/buffetera.webp',
         imageAlt: {
           es: 'Comedor y buffetera de SILÉ en nogal y mármol negro veteado con lámparas colgantes negras',
           en: 'SILÉ dining room and walnut buffet with veined black marble niche and matte black pendant lamps',
@@ -1562,7 +1562,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Cocina en encino claro bajo cielo envigado de madera, protagonizada por una isla monolítica curva de travertino, salpicadero de mármol veteado y cinco colgantes de vidrio.',
           en: 'Light oak kitchen beneath a ribbed wood beam ceiling, anchored by a curved monolithic travertine island, veined marble backsplash, and five glass pendant lights.',
         },
-        image: '/assets/sile/cocina_2_final.jpg',
+        image: '/assets/sile/cocina_2_final.webp',
         imageAlt: {
           es: 'Cocina integral de SILÉ con isla curva de travertino, cielo envigado de madera y cubierta de mármol',
           en: 'SILÉ custom kitchen with curved travertine island, timber beam ceiling, and veined marble backsplash',
@@ -1582,7 +1582,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Alzado interior de la cocina que resalta el encuentro curvo de la piedra travertino con la carpintería de encino claro, nichos abiertos, puertas ocultas y persiana romana de lino.',
           en: 'Interior elevation highlighting the curved travertine island wrap, flush light oak cabinetry, open shelving niches, integrated door, and woven linen Roman shade.',
         },
-        image: '/assets/sile/cocina_1.png',
+        image: '/assets/sile/cocina_1.webp',
         imageAlt: {
           es: 'Vista frontal de la isla curva de travertino y carpintería de encino claro en la cocina de SILÉ',
           en: 'Front view of the curved travertine island and light oak millwork in the SILÉ kitchen',
@@ -1602,7 +1602,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Eje visual a lo largo de la isla de travertino rematado por un gran ventanal en herrería negra hacia el jardín exterior y el perfil urbano de Monterrey, sobre piso pétreo oscuro.',
           en: 'Axial perspective along the travertine island culminating in a black-framed garden window overlooking greenery and Monterrey’s skyline atop dark stone flooring.',
         },
-        image: '/assets/sile/cocina_imagen_3_final.jpg',
+        image: '/assets/sile/cocina_imagen_3_final.webp',
         imageAlt: {
           es: 'Perspectiva longitudinal de la cocina SILÉ con isla de travertino y ventanal hacia el jardín',
           en: 'Axial view of the SILÉ kitchen with travertine island and garden window',
@@ -1622,7 +1622,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Espacio de desayunador con mesa circular de mármol y sillones tapizados en terciopelo terracota, bajo plafón circular con luz indirecta y muro de herrería con lino y espejos de piso a techo.',
           en: 'Intimate breakfast nook with a round marble table and terracotta velvet armchairs under a cove-lit circular ceiling, framed by a blackened steel, linen, and full-height mirror partition.',
         },
-        image: '/assets/sile/desayunador_final.jpg',
+        image: '/assets/sile/desayunador_final.webp',
         imageAlt: {
           es: 'Desayunador de SILÉ con mesa circular de mármol, sillas terracota y muro reticulado de espejos',
           en: 'SILÉ breakfast nook with round marble table, terracotta velvet chairs, and gridded mirror wall',
@@ -1643,7 +1643,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Vestíbulo de acceso a doble altura con muros en estuco cálido, mesa escultórica de nogal, mueble de guardado empotrado en encino claro, luminarias colgantes en cascada y obra pictórica.',
           en: 'Double-height arrival foyer featuring warm mineral plaster walls, sculptural walnut entry table, recessed oak storage cabinet, cascading glass pendants, and contemporary artwork.',
         },
-        image: '/assets/sile/recibidor.png',
+        image: '/assets/sile/recibidor.webp',
         imageAlt: {
           es: 'Recibidor a doble altura de SILÉ con mesa circular de nogal, lámparas colgantes y cuadro de arte',
           en: 'SILÉ double-height foyer with round walnut table, cascading glass pendants, and artwork',
@@ -1664,7 +1664,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Terraza cubierta en piedra oscura veteada con sillones de madera y cordón azul cobalto que dialogan a través de ventanales y cortinajes traslúcidos con el comedor y la sala principal.',
           en: 'Covered front terrace in dark veined stone with timber-and-cobalt rope lounge chairs opening through full-height glazing and sheer curtains into the dining and living rooms.',
         },
-        image: '/assets/sile/terraza_frontal_final.jpg',
+        image: '/assets/sile/terraza_frontal_final.webp',
         imageAlt: {
           es: 'Terraza frontal de SILÉ con sillones de madera y vista hacia el comedor y la sala a través de ventanales',
           en: 'SILÉ front terrace with timber lounge chairs looking through floor-to-ceiling glazing into the dining room',
@@ -1684,7 +1684,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Rincón sereno de descanso exterior resuelto con sillón bajo de lino sobre zoclo de piedra natural, espejo enmarcado en ratán tejido, arbotantes de latón acanalado y plafón de madera oscura.',
           en: 'Serene rear terrace lounge featuring a low-profile linen daybed atop a stone plinth, woven rattan mirror, fluted brass wall sconces, and a warm dark timber soffit.',
         },
-        image: '/assets/sile/terraza_trasera.png',
+        image: '/assets/sile/terraza_trasera.webp',
         imageAlt: {
           es: 'Terraza trasera de SILÉ con sillón bajo de lino sobre piedra, espejo de ratán y arbotantes cálidos',
           en: 'SILÉ rear terrace with low linen daybed on stone plinth, rattan mirror, and warm brass sconces',
@@ -1727,7 +1727,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
       es: 'Sistema modular autoportante con cremalleras ocultas, bastidores metálicos ligeros y fijaciones calibradas a módulos de 60 cm para fabricación CNC e instalación limpia en obra.',
       en: 'Self-supporting modular system with concealed standards, lightweight aluminum frames, and 60 cm grid modules engineered for CNC fabrication and clean on-site assembly.',
     },
-    image: '/assets/tecnomodulare/balzac_closet_nino.png',
+    image: '/assets/tecnomodulare/balzac_closet_nino.webp',
     imageAlt: {
       es: 'Recámara Balzac diseñada en Tecnomodulare con clóset de nogal de piso a techo, panel de TV con repisas LED y lámparas colgantes',
       en: 'Balzac bedroom designed at Tecnomodulare with floor-to-ceiling walnut closet, LED-lit TV panel, and globe pendants',
@@ -1840,7 +1840,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Clóset de piso a techo en nogal oscuro con jaladeras ocultas integradas en el frente, acompañado de iluminación colgante cálida, plafón con rieles empotrados y panel de entretenimiento.',
           en: 'Floor-to-ceiling dark walnut closet with recessed integrated pulls, paired with warm globe pendants, recessed track ceiling, and floating media wall.',
         },
-        image: '/assets/tecnomodulare/balzac_closet_nino.png',
+        image: '/assets/tecnomodulare/balzac_closet_nino.webp',
         imageAlt: {
           es: 'Recámara Balzac con clóset de nogal de piso a techo, panel de TV e iluminación cálida',
           en: 'Balzac bedroom with floor-to-ceiling walnut closet, TV panel, and warm lighting',
@@ -1860,7 +1860,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Módulo de estudio hecho a medida con escritorio corrido, cajonera integrada, librero con puertas de vidrio ahumado y nichos superiores retroiluminados con LED para exhibición.',
           en: 'Custom study unit combining a continuous desk, integrated drawers, smoked-glass bookcase doors, and LED-backlit upper display cubbies.',
         },
-        image: '/assets/tecnomodulare/balzac_escritorio_nino.png',
+        image: '/assets/tecnomodulare/balzac_escritorio_nino.webp',
         imageAlt: {
           es: 'Escritorio a medida en recámara Balzac con vitrina acristalada y nichos superiores iluminados',
           en: 'Custom desk in Balzac bedroom with glass display cabinet and illuminated upper cubbies',
@@ -1880,7 +1880,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Muro de entretenimiento en acabado mate tono tabaco con acento vertical acanalado, consola flotante de tres cajones y repisas voladas con luz LED lineal cálida.',
           en: 'Matte taupe entertainment wall featuring fluted vertical accenting, a three-drawer floating console, and cantilevered shelves with warm linear LED lighting.',
         },
-        image: '/assets/tecnomodulare/balzac_panel_tv.png',
+        image: '/assets/tecnomodulare/balzac_panel_tv.webp',
         imageAlt: {
           es: 'Panel de TV Balzac en tono café mate con lambrín acanalado, consola flotante y repisas iluminadas',
           en: 'Balzac TV wall panel in matte brown with fluted accent, floating console, and lit shelves',
@@ -1900,7 +1900,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Panel modular de piso a techo en madera de encino natural con entrecalle sutil y consola suspendida en negro mate, flanqueado por ventanales de altura completa y concreto aparente.',
           en: 'Floor-to-ceiling modular natural oak media panel with subtle shadow reveals and a matte-black floating console, flanked by full-height windows and exposed concrete.',
         },
-        image: '/assets/tecnomodulare/saq_panel_sala.png',
+        image: '/assets/tecnomodulare/saq_panel_sala.webp',
         imageAlt: {
           es: 'Panel modular de TV en madera de encino claro y consola negra flotante en sala principal',
           en: 'Modular light oak TV wall panel with floating matte-black console in main living room',
@@ -1920,7 +1920,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Composición asimétrica que integra lambrín vertical de nogal, panel liso en tono arena con entrecalles negras, escritorio volado, consola continua y torre lateral de repisas iluminadas.',
           en: 'Asymmetric composition combining fluted walnut paneling, sand-toned matte wall panels with black reveals, cantilevered desk, continuous console, and lit side shelving tower.',
         },
-        image: '/assets/tecnomodulare/saq_panel_tv_secundaria.png',
+        image: '/assets/tecnomodulare/saq_panel_tv_secundaria.webp',
         imageAlt: {
           es: 'Panel de TV secundaria con lambrín de nogal, escritorio integrado y mueble lateral iluminado',
           en: 'Secondary TV wall with walnut slat panel, integrated desk, and illuminated side tower',
@@ -1940,7 +1940,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Aplicación arquitectónica del sistema de paneles en madera de nogal con perfil perimetral retroiluminado en plafón y zoclo, enmarcando un nicho central con espejo circular y consola flotante.',
           en: 'Architectural wall application of walnut modular panels with top and bottom perimeter LED coves framing a central textured niche with circular mirror and floating credenza.',
         },
-        image: '/assets/tecnomodulare/aplicacion_closet_modular.png',
+        image: '/assets/tecnomodulare/aplicacion_closet_modular.webp',
         imageAlt: {
           es: 'Aplicación arquitectónica de muro modular en nogal con iluminación perimetral y nicho central con espejo',
           en: 'Architectural walnut modular wall system with perimeter lighting and central mirror niche',
@@ -1960,7 +1960,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Sistema de vestidor abierto sobre paneles claros texturizados, configurando repisas en nogal, barras metálicas negras, zapateras inclinadas, módulos de cajones con frente acristalado y cajonera lateral.',
           en: 'Open walk-in closet system mounted on light textured wall panels, integrating walnut shelves, black hanging rails, angled shoe trays, glass-front drawers, and side chest.',
         },
-        image: '/assets/tecnomodulare/prototipo_closet_modular_1.png',
+        image: '/assets/tecnomodulare/prototipo_closet_modular_1.webp',
         imageAlt: {
           es: 'Prototipo de clóset modular en versión clara con paneles beige, repisas de madera y cajones oscuros',
           en: 'Light edition modular closet prototype with beige panels, timber shelves, and dark drawer units',
@@ -1980,7 +1980,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Versión nocturna del sistema modular en acabado gris grafito y madera ahumada, potenciada con iluminación LED indirecta superior e inferior que otorga ligereza flotante al vestidor.',
           en: 'Evening dark-edition modular closet in graphite matte and smoked timber, enhanced by upper and lower indirect LED coves giving the dressing wall a floating presence.',
         },
-        image: '/assets/tecnomodulare/prototipo_closet_modular_2.png',
+        image: '/assets/tecnomodulare/prototipo_closet_modular_2.webp',
         imageAlt: {
           es: 'Prototipo de clóset modular en acabado grafito oscuro con iluminación LED indirecta superior e inferior',
           en: 'Dark graphite modular closet prototype with indirect upper and lower LED lighting',
@@ -2000,7 +2000,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Vestidor estructurado en módulos repetibles de 60 cm con perfiles verticales luminosos de piso a techo, cajoneras flotantes en nogal, zapateras abiertas y zona central de guardado.',
           en: 'Dressing system organized on repeatable 60 cm bays with full-height illuminated vertical standards, floating walnut drawer blocks, open shoe shelves, and central storage.',
         },
-        image: '/assets/tecnomodulare/closet_60cm_render.png',
+        image: '/assets/tecnomodulare/closet_60cm_render.webp',
         imageAlt: {
           es: 'Clóset modular de 60 cm con rieles verticales iluminados con LED, cajoneras flotantes de nogal y repisas',
           en: '60 cm modular closet with LED-illuminated vertical rails, floating walnut drawers, and shelving',
@@ -2043,7 +2043,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
       es: 'Adecuación interior corporativa sobre marcos estructurales existentes con plafón suspendido modular y canceles autoportantes, complementada por planos ejecutivos de cimentación, topografía y acabados para obra universitaria.',
       en: 'Corporate interior fit-out within existing structural frames featuring a suspended modular waffle ceiling and glazed partitions, paired with foundation, topographic, and finishes executive drawings for university buildings.',
     },
-    image: '/assets/servicio-social-uanl/oficinas_escena_12.png',
+    image: '/assets/servicio-social-uanl/oficinas_escena_12.webp',
     imageAlt: {
       es: 'Planta abierta de las oficinas DPOEEU UANL con plafón reticular de madera e iluminación LED lineal, estaciones de trabajo y zona lounge',
       en: 'Open floorplate of UANL DPOEEU offices featuring illuminated timber waffle ceiling, workstations, and collaborative lounge',
@@ -2182,7 +2182,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Vista general del estudio de planeación unificado por un plafón reticular de madera con iluminación LED lineal, integrando estaciones técnicas, columnas grafito y área lounge con acentos institucionales.',
           en: 'Overview of the planning studio unified by a linear-LED wood waffle ceiling, integrating technical workstations, graphite columns, and an institutional lounge.',
         },
-        image: '/assets/servicio-social-uanl/oficinas_escena_12.png',
+        image: '/assets/servicio-social-uanl/oficinas_escena_12.webp',
         imageAlt: {
           es: 'Vista general de oficinas DPOEEU UANL con plafón reticular de madera iluminado y estaciones de trabajo',
           en: 'Overview of UANL DPOEEU offices with illuminated timber waffle ceiling and workstations',
@@ -2202,7 +2202,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Módulos de trabajo técnico equipados con divisores acústicos en azul institucional y pizarrones móviles para revisión de cortes, detalles constructivos y seguimiento de obra.',
           en: 'Technical workbenches equipped with institutional blue acoustic dividers and mobile whiteboards for reviewing architectural sections, details, and site progress.',
         },
-        image: '/assets/servicio-social-uanl/oficinas_escena_02.png',
+        image: '/assets/servicio-social-uanl/oficinas_escena_02.webp',
         imageAlt: {
           es: 'Estaciones de trabajo en oficinas DPOEEU UANL con pizarrones de detalles arquitectónicos',
           en: 'Workstations at UANL DPOEEU offices with architectural detail whiteboards',
@@ -2222,7 +2222,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Perspectiva longitudinal del área operativa rematada por una mampara reticular de madera y vidrio que enmarca el archivo técnico y las áreas de coordinación.',
           en: 'Axial view along the operational floorplate culminating in a timber-and-glass grid partition framing the technical plan archive and coordination rooms.',
         },
-        image: '/assets/servicio-social-uanl/oficinas_escena_03.png',
+        image: '/assets/servicio-social-uanl/oficinas_escena_03.webp',
         imageAlt: {
           es: 'Eje longitudinal de las oficinas DPOEEU hacia la mampara de madera y archivo técnico',
           en: 'Longitudinal view of DPOEEU offices toward the timber grid partition and technical archive',
@@ -2242,7 +2242,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Espacio flexible de trabajo informal y lectura con mobiliario suave en tonos azul y amarillo UANL, adyacente al acceso acristalado con gráfica institucional del departamento.',
           en: 'Flexible informal work and reading lounge with soft seating in UANL blue and yellow tones beside the glazed institutional entry.',
         },
-        image: '/assets/servicio-social-uanl/oficinas_escena_05.png',
+        image: '/assets/servicio-social-uanl/oficinas_escena_05.webp',
         imageAlt: {
           es: 'Zona lounge colaborativa en oficinas DPOEEU junto al muro acristalado institucional',
           en: 'Collaborative lounge area at DPOEEU offices beside the glazed institutional corridor',
@@ -2262,7 +2262,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Sala de reuniones delimitada por canceles de vidrio templado sin marcos que conservan la amplitud visual y la continuidad del plafón reticular iluminado hacia el estudio principal.',
           en: 'Conference room enclosed by frameless tempered glass partitions preserving visual openness and the continuity of the illuminated timber waffle ceiling.',
         },
-        image: '/assets/servicio-social-uanl/oficinas_escena_11.png',
+        image: '/assets/servicio-social-uanl/oficinas_escena_11.webp',
         imageAlt: {
           es: 'Sala de juntas acristalada de DPOEEU UANL con mesa blanca y vista hacia el área operativa',
           en: 'Glazed conference room at UANL DPOEEU with white meeting table overlooking the main studio',
@@ -2282,7 +2282,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Barra de café empotrada con cubierta pétrea oscura, repisas de madera retroiluminadas con LED, alacena superior de vidrio ahumado y refrigeradores integrados junto a la sala de trabajo.',
           en: 'Recessed coffee station with dark stone counter, LED-backlit timber shelving, smoked-glass upper cabinet, and built-in chillers next to the meeting area.',
         },
-        image: '/assets/servicio-social-uanl/oficinas_escena_08.png',
+        image: '/assets/servicio-social-uanl/oficinas_escena_08.webp',
         imageAlt: {
           es: 'Estación de café en oficinas DPOEEU con repisas de madera iluminadas y cubierta oscura',
           en: 'Coffee bar station at DPOEEU offices with backlit wood shelving and dark stone counter',
@@ -2302,7 +2302,7 @@ export const WORKS_PROJECTS: FeaturedProject[] = [
           es: 'Salón de presentaciones y sesiones institucionales con sillería en madera clara, emblema de la UANL tallado en madera y cielo artesonado con iluminación lineal continua.',
           en: 'Presentation and briefing hall furnished with light timber seating, a carved wooden UANL emblem, and a bright coffered wood ceiling with continuous linear lighting.',
         },
-        image: '/assets/servicio-social-uanl/oficinas_escena_14.png',
+        image: '/assets/servicio-social-uanl/oficinas_escena_14.webp',
         imageAlt: {
           es: 'Auditorio de oficinas DPOEEU UANL con sillería de madera clara, emblema UANL y plafón reticular',
           en: 'Auditorium at UANL DPOEEU offices with light wood chairs, UANL emblem, and coffered LED ceiling',

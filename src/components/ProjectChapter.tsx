@@ -25,6 +25,12 @@ interface ProjectChapterProps {
   focusTarget?: ProjectFocusTarget | null;
 }
 
+function getThumbUrl(url: string): string {
+  if (!url.startsWith('/assets/') || !url.endsWith('.webp')) return url;
+  const lastSlash = url.lastIndexOf('/');
+  return `${url.slice(0, lastSlash)}/thumbs${url.slice(lastSlash)}`;
+}
+
 export function ProjectChapter({
   index,
   project,
@@ -206,6 +212,11 @@ export function ProjectChapter({
           {hasMultipleAreas ? (
             areas.map((area, idx) => {
               const isActive = idx === safeIndex;
+              const prevIdx = (safeIndex - 1 + areas.length) % areas.length;
+              const nextIdx = (safeIndex + 1) % areas.length;
+              const shouldMount =
+                isActive || idx === prevIdx || idx === nextIdx;
+              if (!shouldMount) return null;
               const isPortrait =
                 area.stageFit === 'contain' || portraitById[area.id] === true;
               return (
@@ -223,7 +234,7 @@ export function ProjectChapter({
                   <img
                     src={area.image}
                     alt={area.imageAlt[lang]}
-                    loading={idx === 0 ? 'eager' : 'lazy'}
+                    loading={index === 0 && idx === 0 ? 'eager' : 'lazy'}
                     decoding="async"
                     onLoad={(e) => {
                       const img = e.currentTarget;
@@ -348,7 +359,7 @@ export function ProjectChapter({
                     }`}
                   >
                     <ArchitecturalImage
-                      src={area.image}
+                      src={getThumbUrl(area.image)}
                       alt={area.imageAlt[lang]}
                       fallbackTitle={area.title[lang]}
                       className={`w-full h-full object-cover object-center transition-transform duration-500 ease-out ${
@@ -768,9 +779,10 @@ export function ProjectChapter({
                       }`}
                     >
                       <img
-                        src={area.image}
+                        src={getThumbUrl(area.image)}
                         alt={area.imageAlt[lang]}
                         loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover object-center"
                       />
                       <span
