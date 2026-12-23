@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
   ArrowUpRight,
   ChevronDown,
@@ -42,6 +42,8 @@ export function ProjectChapter({
   const [isFullViewOpen, setIsFullViewOpen] = useState(false);
   const [portraitById, setPortraitById] = useState<Record<string, boolean>>({});
   const [touchStartX, setTouchStartX] = useState<number | null>(null);
+  const stageTouchRef = useRef<{ x: number; y: number } | null>(null);
+  const didSwipeStageRef = useRef(false);
 
   const areas = project.areas ?? [];
   const hasMultipleAreas = areas.length > 1;
@@ -194,7 +196,32 @@ export function ProjectChapter({
               ? `Ver imagen completa de ${fullViewTitle}`
               : `View full image of ${fullViewTitle}`
           }
-          onClick={() => setIsFullViewOpen(true)}
+          onClick={() => {
+            if (didSwipeStageRef.current) {
+              didSwipeStageRef.current = false;
+              return;
+            }
+            setIsFullViewOpen(true);
+          }}
+          onTouchStart={(e) => {
+            if (e.touches.length === 1 && hasMultipleAreas) {
+              didSwipeStageRef.current = false;
+              stageTouchRef.current = {
+                x: e.touches[0].clientX,
+                y: e.touches[0].clientY,
+              };
+            }
+          }}
+          onTouchEnd={(e) => {
+            if (!stageTouchRef.current || !hasMultipleAreas) return;
+            const dx = e.changedTouches[0].clientX - stageTouchRef.current.x;
+            const dy = e.changedTouches[0].clientY - stageTouchRef.current.y;
+            stageTouchRef.current = null;
+            if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+              didSwipeStageRef.current = true;
+              handleStep(dx < 0 ? 1 : -1);
+            }
+          }}
           onKeyDown={(e) => {
             if (e.key === 'Enter' || e.key === ' ') {
               e.preventDefault();
@@ -207,7 +234,7 @@ export function ProjectChapter({
               handleStep(-1);
             }
           }}
-          className="relative aspect-[4/3] w-full overflow-hidden bg-[#161615] cursor-zoom-in"
+          className="relative aspect-[4/3] w-full overflow-hidden bg-[#161615] cursor-zoom-in touch-pan-y select-none"
         >
           {hasMultipleAreas ? (
             areas.map((area, idx) => {
