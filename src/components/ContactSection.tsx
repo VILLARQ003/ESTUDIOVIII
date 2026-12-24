@@ -1,5 +1,5 @@
 import { FormEvent, useState } from 'react';
-import { ArrowUpRight, Check, Copy, PencilLine } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, Mail, PencilLine } from 'lucide-react';
 import { Language, STUDIO_CONFIG, UI_COPY } from '../data/portfolio';
 import {
   buildDirectWhatsAppUrl,
@@ -22,6 +22,34 @@ export function ContactSection({ lang }: ContactSectionProps) {
   const [details, setDetails] = useState('');
   const [isPrepared, setIsPrepared] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [emailMenuOpen, setEmailMenuOpen] = useState(false);
+  const [emailCopied, setEmailCopied] = useState(false);
+
+  const emailSubject =
+    lang === 'es'
+      ? 'Consulta de proyecto — ESTUDIO - VIII'
+      : 'Project inquiry — ESTUDIO - VIII';
+  const emailBody =
+    lang === 'es'
+      ? 'Hola ESTUDIO - VIII,\n\nMe gustaría solicitar información sobre un proyecto:\n- Ubicación:\n- Tipología:\n- Detalles:'
+      : 'Hello ESTUDIO - VIII,\n\nI would like to inquire about a project:\n- Location:\n- Typology:\n- Details:';
+
+  const encodedSubject = encodeURIComponent(emailSubject);
+  const encodedBody = encodeURIComponent(emailBody);
+
+  const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(STUDIO_CONFIG.email)}&su=${encodedSubject}&body=${encodedBody}`;
+  const outlookComposeUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encodeURIComponent(STUDIO_CONFIG.email)}&subject=${encodedSubject}&body=${encodedBody}`;
+  const mailtoUrl = `mailto:${STUDIO_CONFIG.email}?subject=${encodedSubject}&body=${encodedBody}`;
+
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(STUDIO_CONFIG.email);
+      setEmailCopied(true);
+      window.setTimeout(() => setEmailCopied(false), 2200);
+    } catch {
+      setEmailCopied(false);
+    }
+  };
 
   const selectedTypologyOption =
     UI_COPY.contact.typologyOptions.find((opt) => opt.value === typologyValue) ??
@@ -116,12 +144,103 @@ export function ContactSection({ lang }: ContactSectionProps) {
                 <p className="font-serif text-[13px] text-[#76746E] mb-1">
                   {UI_COPY.contact.emailLabel[lang]}
                 </p>
-                <a
-                  href={`mailto:${STUDIO_CONFIG.email}`}
-                  className="text-[#1A1A18] border-b border-[#1A1A18]/25 hover:border-[#1A1A18] pb-0.5 transition-colors duration-150"
+                <button
+                  type="button"
+                  onClick={() => setEmailMenuOpen((prev) => !prev)}
+                  aria-expanded={emailMenuOpen}
+                  className="group inline-flex items-center gap-2 text-[#1A1A18] border-b border-[#1A1A18]/25 hover:border-[#1A1A18] pb-0.5 transition-colors duration-150 cursor-pointer"
                 >
-                  {STUDIO_CONFIG.email}
-                </a>
+                  <span>{STUDIO_CONFIG.email}</span>
+                  <ArrowUpRight
+                    className={`w-3.5 h-3.5 text-[#76746E] group-hover:text-[#1A1A18] transition-transform duration-150 ${
+                      emailMenuOpen ? 'rotate-90' : 'group-hover:translate-x-0.5 group-hover:-translate-y-0.5'
+                    }`}
+                    aria-hidden="true"
+                  />
+                </button>
+
+                {emailMenuOpen && (
+                  <div className="mt-3.5 bg-white border border-[#1A1A18]/12 p-3.5 space-y-2.5 text-xs">
+                    <p className="font-mono text-[10.5px] uppercase tracking-[0.06em] text-[#76746E]">
+                      {lang === 'es' ? 'Enviar correo con:' : 'Compose email via:'}
+                    </p>
+                    <div className="flex flex-col divide-y divide-[#1A1A18]/8">
+                      <a
+                        href={gmailComposeUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group py-2 inline-flex items-center justify-between text-[#1A1A18] hover:text-[#1B4332] transition-colors duration-150"
+                      >
+                        <span className="inline-flex items-center gap-2 font-medium">
+                          <Mail className="w-3.5 h-3.5 text-[#1B4332]" aria-hidden="true" />
+                          <span>Gmail</span>
+                        </span>
+                        <ArrowUpRight
+                          className="w-3.5 h-3.5 text-[#76746E] group-hover:text-[#1B4332] transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                          aria-hidden="true"
+                        />
+                      </a>
+
+                      <a
+                        href={outlookComposeUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group py-2 inline-flex items-center justify-between text-[#1A1A18] hover:text-[#1B4332] transition-colors duration-150"
+                      >
+                        <span className="inline-flex items-center gap-2">
+                          <Mail className="w-3.5 h-3.5 text-[#76746E]" aria-hidden="true" />
+                          <span>Outlook Web</span>
+                        </span>
+                        <ArrowUpRight
+                          className="w-3.5 h-3.5 text-[#76746E] group-hover:text-[#1B4332] transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                          aria-hidden="true"
+                        />
+                      </a>
+
+                      <a
+                        href={mailtoUrl}
+                        className="group py-2 inline-flex items-center justify-between text-[#1A1A18] hover:text-[#1B4332] transition-colors duration-150"
+                      >
+                        <span className="inline-flex items-center gap-2">
+                          <Mail className="w-3.5 h-3.5 text-[#76746E]" aria-hidden="true" />
+                          <span>
+                            {lang === 'es'
+                              ? 'Otra app de correo'
+                              : 'Default mail app'}
+                          </span>
+                        </span>
+                        <ArrowUpRight
+                          className="w-3.5 h-3.5 text-[#76746E] group-hover:text-[#1B4332] transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                          aria-hidden="true"
+                        />
+                      </a>
+
+                      <button
+                        type="button"
+                        onClick={handleCopyEmail}
+                        className="pt-2.5 pb-0.5 inline-flex items-center justify-between text-[#57554F] hover:text-[#1A1A18] transition-colors duration-150 cursor-pointer"
+                      >
+                        <span className="inline-flex items-center gap-2">
+                          {emailCopied ? (
+                            <>
+                              <Check className="w-3.5 h-3.5 text-[#1B4332]" aria-hidden="true" />
+                              <span className="text-[#1B4332] font-medium">
+                                {lang === 'es' ? 'Correo copiado' : 'Email copied'}
+                              </span>
+                            </>
+                          ) : (
+                            <>
+                              <Copy className="w-3.5 h-3.5 text-[#76746E]" aria-hidden="true" />
+                              <span>
+                                {lang === 'es' ? 'Copiar dirección' : 'Copy address'}
+                              </span>
+                            </>
+                          )}
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                )}
               </div>
 
               <div className="py-5">
